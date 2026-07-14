@@ -12,3 +12,9 @@ node_modules/
 # OS
 .DS_Store
 Thumbs.db
+
+# Django
+Backend/semantic_dms/db.sqlite3
+media/
+staticfiles/
+*.pyo
